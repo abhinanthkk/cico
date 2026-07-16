@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local application data and secrets
+web/front/instance/
+web/front/settings/config.py
